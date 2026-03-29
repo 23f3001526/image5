@@ -1,0 +1,7 @@
+{
+  "prompt": "Editorial illustration, printmaking aesthetic...[full prompt above]",
+  "model": "Banana (Gemini Imagen)",
+  "dataset_name": "WWF Living Planet Index",
+  "dataset_url": "https://www.livingplanetindex.org/data_portal",
+  "insight": "Wildlife populations have declined by an average of 69% since 1970 — in just one human lifetime."
+}
